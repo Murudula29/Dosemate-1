@@ -1,0 +1,122 @@
+/* General Body Styling */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Chatbot Container */
+.chatbot-container {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  z-index: 1000;
+}
+
+/* Help Me Button */
+.help-me-btn {
+  width: 80px;
+  height: 80px;
+  background-color: #3082b1;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 80px;
+  border-radius: 50%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.help-me-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Chatbot Popup */
+.chatbot {
+  width: 250px;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #3082b1;
+  position: fixed;
+  bottom: 120px;
+  right: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Messages */
+.messages {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+/* User Messages */
+.user {
+  text-align: left; /* Left align user's messages */
+  color: #4a90e2; /* Change user message color */
+  background-color: #7aa4aa; /* Light blue background */
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+  max-width: 75%;
+  margin-left: 15px;
+}
+
+/* Bot Messages */
+.bot {
+  text-align: right; /* Right align bot's messages */
+  color: #fff;
+  background-color: #8ab1cb; /* Green background for bot messages */
+  padding: 8px;
+  border-radius: 8px;
+  margin: 5px 0;
+  max-width: 75%;
+  margin-right: 15px;
+}
+
+/* Loading Spinner */
+.loading {
+  text-align: center;
+  padding: 10px;
+}
+
+.loading-spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+}
+
+/* Animation for spinner */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Input Field */
+input {
+  width: calc(100% - 50px);
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* Send Button */
+button {
+  padding: 5px;
+  background-color: #f1f1f1;
+  color: rgb(69, 68, 68);
+  width: 100px;
+  margin: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #dcdcdc;
+}
